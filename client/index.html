@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Collaborative Canvas - Minimal</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="toolbar">
+    <label>Color: <input id="color" type="color" value="#000000"></label>
+    <label>Width: <input id="width" type="range" min="1" max="40" value="4"></label>
+    <button id="undo">Undo</button>
+    <button id="redo">Redo</button>
+    <span id="status">Disconnected</span>
+  </div>
+  <div id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+  <script type="module" src="/client/main.js"></script>
+</body>
+</html>
